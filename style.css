@@ -1,0 +1,78 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.navbar{
+    position: sticky;
+    top:0;
+    z-index:1000;
+    background:linear-gradient(135deg,#111827,#1f2937);
+}
+
+.hero{
+    background:linear-gradient(
+    135deg,
+    #0f172a,
+    #9333ea,
+    #2563eb);
+    color:white;
+    text-align:center;
+    padding:120px 0;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.profile-img:hover{
+    transform:scale(1.08);
+}
+
+.highlight{
+    color:#ffd700;
+}
+
+.card{
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.progress{
+    height:25px;
+}
+
+.progress-bar{
+    font-weight:bold;
+}
+
+#contact{
+    background:#212529;
+    color:white;
+}
+
+#contact .btn{
+    margin:10px;
+}
+
+.footer{
+    background:#111827;
+    color:white;
+    padding:30px 0;
+}
+
+.footer h4{
+    font-weight:bold;
+}
+
+html{
+    scroll-behavior:smooth;
+}
